@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>バレエアプリBALLET</title>
+  <meta name="description" content="バレエをもっと手軽に。レッスンチケットの購入・保有・受講がスマホで完結。スタジオ通いが便利になるバレエ専用アプリ。">
+  <meta name="apple-mobile-web-app-title" content="バレエアプリ BALLET">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="バレエアプリ BALLET">
+  <meta property="og:description" content="レッスン予約・受講・チケット管理がスマホで完結！">
+  <meta property="og:url" content="https://www.j-bi.com/">
+  <meta property="og:site_name" content="バレエアプリ BALLET">
+  <link rel="canonical" href="https://www.j-bi.com/">
+  <link rel="icon" href="img/favicon.ico">
+  
+  <!-- ===== 外部ライブラリ ===== -->
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  
+  <!-- Slick Carousel -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  
+  <!-- ===== カスタムスタイル ===== -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- ===== フォント ===== -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ===== ヘッダー ===== -->
+  <header>
+    <img src="img/logo.svg" class="header-logo" alt="バレエアプリBALLETのロゴ">
+    <h2 class="header-title-primary">通う人も、運営する人も、</h2>
+    <h2 class="header-title-secondary">使いやすさを一つに。</h2>
+    <img src="img/phone.png" class="header-phone" alt="スマートフォンでバレエアプリを使用している様子">
+    <div class="header-app-container">
+      <h2 class="header-app-title">バレエアプリ</h2>
+      <img src="img/appicon.png" class="appicon" alt="BALLETアプリのアイコン">
+    </div>
+    <h1>BALLET</h1>
+  </header>
+
+  <main>
+    <!-- ===== 体験レッスンセクション ===== -->
+    <section id="trial-section" class="trial-section">
+      <p class="section-caption">オープンクラス 大人のためのバレエレッスン</p>
+      <div class="trial-price-box">
+        <div class="trial-price-label-bg">
+          <span class="trial-price-label">初回体験<br>レッスン</span>
+        </div>
+        <div class="trial-price-amount">
+          <span class="trial-price-digit1">1</span>
+          <span class="trial-price-digit2">2</span>
+          <span class="trial-price-digit3">0</span>
+          <span class="trial-price-digit4">0</span>
+        </div>
+        <div class="trial-price-unit">
+          <span class="trial-price-tax">（税込）</span><span class="trial-price-currency">円</span>
+        </div>
+      </div>
+      <div class="trial-app-highlight">
+        <div class="trial-app-caption-container">
+          <p class="trial-app-caption">無料インストール・体験予約はこちらから</p>
+          <i class="fas fa-arrow-down trial-app-arrow"></i>
+        </div>
+        <div class="trial-app-download">
+          <a href="https://apps.apple.com/jp/app/バレエアプリ/id1502873554" class="app-download-btn app-store-btn">
+            <img src="img/appstore.svg" alt="App Storeからダウンロード">
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.kouros.app1" class="app-download-btn google-play-btn">
+            <img src="img/googleplay.svg" alt="Google Playで手に入れよう">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== アプリ機能セクション ===== -->
+    <section id="app-features" class="app-features">
+      <div class="feature-tabs">
+        <!-- タブ1: レッスン受講用 -->
+        <input type="radio" id="tab1" name="tab" checked>
+        <label for="tab1" aria-label="レッスン受講用スライド切り替え">レッスン受講はこちら</label>
+        
+        <!-- タブ2: 主宰・先生用 -->
+        <input type="radio" id="tab2" name="tab">
+        <label for="tab2" aria-label="主宰、先生用スライド切り替え">主宰、先生はこちら</label>
+        
+        <!-- タブ1のコンテンツ: レッスン受講 -->
+        <div class="feature-tab-content" id="content1">
+          <!-- スライダー画像 -->
+          <div class="feature-slider-images-1">
+            <div><img src="img/slick1.png" alt="レッスン予約とチケット管理の画面"></div>
+            <div><img src="img/slick2.png" alt="スマホでチケット購入の画面"></div>
+            <div><img src="img/slick3.png" alt="QRコードで受講確認の画面"></div>
+            <div><img src="img/slick4.png" alt="ポイント機能の画面"></div>
+          </div>
+          
+          <!-- スライダーテキスト -->
+          <div class="feature-slider-text-1">
+            <div><p>レッスンの予約もチケットも、<br>アプリで全部見えるから安心</p></div>
+            <div><p>いつでもどこでもスマホで<br>レッスンチケットが購入可能</p></div>
+            <div><p>受講当日は<br>アプリのQRコードを見せるだけ</p></div>
+            <div><p>ポイントも貯められて、<br>貯めたポイントで受講も可能</p></div>
+          </div>
+          
+          <!-- スタジオ情報 -->
+          <div class="feature-contents-1">
+            <div class="feature-section-title">
+              <h3>スタジオ</h3>
+              <p>現在アプリで利用可能なスタジオをご紹介</p>
+            </div>
+            
+            <!-- 追加用テンプレート: スタジオカード（コピペで下に追加）
+            <div class="studio-card">
+              <p class="studio-card-name">スタジオ名を入力</p>
+              <div class="studio-card-info">
+                <address>
+                  <p>住所：都道府県市区町村〜番地</p>
+                  <p>電話：<a href="tel:0000000000">000-0000-0000</a></p>
+                  <p>アクセス：最寄駅・徒歩分数など</p>
+                </address>
+              </div>
+              <div class="studio-card-map">
+                 片方は画像、もう片方はGoogle Mapsを推奨 
+                <img src="img/studioX.jpg" alt="スタジオ外観の画像">
+                <iframe src="Googleマップの埋め込みURL" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+              <p class="studio-card-schedule"><a href="https://example.com" target="_blank" rel="noopener noreferrer">レッスンスケジュール 他 HPはこちら</a></p>
+            </div> 
+            -->
+            <!-- クーロスバレエスタジオ学芸大学 -->
+            <div class="studio-card">
+              <p class="studio-card-name">クーロスバレエスタジオ学芸大学</p>
+              <div class="studio-card-info">
+                <address>
+                  <p>住所：東京都目黒区鷹番2-8-13 学芸大カワナビル1F</p>
+                  <p>電話：<a href="tel:0357685330">03-5768-5330</a></p>
+                  <p>アクセス：東急東横線学芸大学駅徒歩4分</p>
+                </address>
+              </div>
+              <div class="studio-card-map">
+                <img src="img/studio1.jpg" alt="クーロスバレエスタジオ学芸大学の外観">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3242.9652597577483!2d139.6844451112092!3d35.62858293275029!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f4cd97009c7d%3A0xd6d682a924f5abfa!2z44Kv44O844Ot44K544OQ44Os44Ko44K544K_44K444Kq5a2m6Iq45aSn5a2m!5e0!3m2!1sja!2sjp!4v1753963241957!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+              <p class="studio-card-schedule"><a href="https://www.kouros.com/studio/#gakudai">レッスンスケジュール 他 HPはこちら</a></p>
+            </div>
+            
+            <!-- クーロスバレエスタジオ横浜 -->
+            <div class="studio-card">
+              <p class="studio-card-name">クーロスバレエスタジオ横浜</p>
+              <div class="studio-card-info">
+                <address>
+                  <p>住所：横浜市西区浅間町1-13-1 横浜浅間町ビル6F</p>
+                  <p>電話：<a href="tel:045-534-8512">045-534-8512</a></p>
+                  <p>アクセス：横浜駅西口より徒歩10分</p>
+                </address>
+              </div>
+              <div class="studio-card-map">
+                <img src="img/studio2.jpg" alt="クーロスバレエスタジオ横浜の外観">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3249.603674500514!2d139.61044281120235!3d35.46460504172982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60185c096952a5e3%3A0x1e4647c5bc89a5c0!2z44CSMjIwLTAwNzIg56We5aWI5bed55yM5qiq5rWc5biC6KW_5Yy65rWF6ZaT55S677yR5LiB55uu77yR77yT4oiS77yRIOaoqua1nOa1hemWk-eUuuODk-ODqyA2Zg!5e0!3m2!1sja!2sjp!4v1753967179641!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+              <p class="studio-card-schedule"><a href="https://www.kouros.com/studio/#yokohama">レッスンスケジュール 他 HPはこちら</a></p>
+            </div>
+            
+            <!-- Dance Studio KAPONO津田沼 -->
+            <div class="studio-card">
+              <p class="studio-card-name">Dance Studio KAPONO津田沼</p>
+              <div class="studio-card-info">
+                <address>
+                  <p>住所：千葉県習志野市津田沼1-23-1 イオンモール津田沼1F</p>
+                  <p>電話：<a href="tel:070-9335-2676">070-9335-2676</a></p>
+                  <p>アクセス：新京成線 新津田沼駅北口から店舗2Fへ直結</p>
+                </address>
+              </div>
+              <div class="studio-card-map">
+                <div class="no-image">
+                  <p>No Image</p>
+                </div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.460749789253!2d140.02049388885496!3d35.690277800000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60228024332470a5%3A0xe24f6d48be58cc73!2z44Kk44Kq44Oz44Oi44O844Or5rSl55Sw5rK8!5e0!3m2!1sja!2sjp!4v1753967346222!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+              <p class="studio-card-schedule"><a href="https://www.kouros.com/studio/#tsudanuma">レッスンスケジュール 他 HPはこちら</a></p>
+            </div>
+            
+            <!-- クーロスバレエスタジオ日本橋 -->
+            <div class="studio-card">
+              <p class="studio-card-name">クーロスバレエスタジオ日本橋</p>
+              <div class="studio-card-info">
+                <address>
+                  <p>住所：東京都中央区日本橋富沢町4-10 京成日本橋富沢町ビル地下１階</p>
+                  <p>電話：<a href="tel:050-1564-8846">050-1564-8846</a></p>
+                  <p>アクセス：東京メトロ日比谷線･都営浅草線 人形町駅 徒歩3分半<br>蔵門線 水天宮前駅徒歩5分<br>都営新宿線 浜町駅徒歩7分<br>都営新宿線 馬喰横山駅徒歩7分<br>JR総武快速線 馬喰町駅徒歩7分<br>都営地下鉄浅草線 東日本橋駅徒歩7分</p>
+                </address>
+              </div>
+              <div class="studio-card-map">
+                <img src="img/studio3.jpg" alt="クーロスバレエスタジオ日本橋の外観">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.5519017563042!2d139.7804955112117!3d35.68803402948615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018894e01df2c17%3A0xca7f604d88e5c0d8!2z44CSMTAzLTAwMDYg5p2x5Lqs6YO95Lit5aSu5Yy65pel5pys5qmL5a-M5rKi55S677yU4oiS77yR77yQIOS6rOaIkOaXpeacrOapi-WvjOayoueUuuODk-ODqyAx!5e0!3m2!1sja!2sjp!4v1753967405058!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+              <p class="studio-card-schedule"><a href="https://www.kouros.com/studio/#nihonbashi">レッスンスケジュール 他 HPはこちら</a></p>
+            </div>
+            
+            <!-- スタジオ掲載募集 -->
+            <div id="studio-section" class="studio-invitation">
+              <h4 class="studio-invitation-title">あなたの通っているお教室をご紹介ください！</h4>
+              <div class="studio-invitation-image">
+                <img src="img/invite1.jpeg" alt="掲載教室募集中のイメージ">
+                <p>掲載教室募集中</p>
+              </div>
+              <p class="studio-invitation-text">掲載は簡単&無料です。<br>教室の魅力をもっと広げる第一歩を今ここから。</p>
+              <button id="toggleForm1" class="invitation-btn">スタジオ掲載のご相談はこちら</button>
+              
+              <!-- モーダルフォーム1: スタジオ掲載相談 -->
+              <div class="modal-overlay" id="formOverlay1">
+                <div class="modal-form-box">
+                  <form action="https://formsubmit.co/https://www.j-bi.com/" method="POST">
+                    <p>スタジオ・講師推奨フォーム</p>
+                    <input type="text" name="name" placeholder="氏名(必須)" required>
+                    <input type="email" name="email" placeholder="メールアドレス(必須)" required>
+                    <input type="text" name="teacher-name" placeholder="推奨講師名(連絡先)" required>
+                    <input type="text" name="school-name" placeholder="推奨教室名(連絡先)" required>
+                    <textarea name="message" rows="5" placeholder="自由記入欄"></textarea>
+                    <input type="hidden" name="_next" value="https://www.j-bi.com/thanks.html">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="submit" value="送信">
+                  </form>
+                  <div class="modal-close">
+                    <button class="modal-close-btn" id="closeForm1">✕ 閉じる</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- タブ2のコンテンツ: 主宰・先生用 -->
+        <div class="feature-tab-content" id="content2">
+          <!-- スライダー画像 -->
+          <div class="feature-slider-images-2">
+            <div><img src="img/slick1.png" alt="スケジュール・チケット・受講者管理の画面"></div>
+            <div><img src="img/slick2.png" alt="オンラインでチケット購入の画面"></div>
+            <div><img src="img/slick3.png" alt="QRコードで受講確認の画面"></div>
+            <div><img src="img/slick4.png" alt="ポイント機能の画面"></div>
+          </div>
+          
+          <!-- スライダーテキスト -->
+          <div class="feature-slider-text-2">
+            <div><p>スケジュール・チケット・受講者管理<br>このアプリで全て完結</p></div>
+            <div><p>チケットはオンラインで随時購入可能<br>受講機会を逃しません</p></div>
+            <div><p>受講当日はQRコードを確認するだけ<br>受付もスムーズに</p></div>
+            <div><p>ポイント機能で<br>受講ごとにリピートを後押しできます</p></div>
+          </div>
+          
+          <!-- 講師情報 -->
+          <div class="feature-contents-2">
+            <div class="feature-section-title">
+              <h3>講師</h3>
+              <p>現在レッスンを実施している講師をご紹介</p>
+            </div>
+            
+            <!-- 追加用テンプレート: 講師カード（コピペで下に追加）
+            <div class="teacher-card">
+              <div class="teacher-card-name">
+                <p>講師氏名</p>
+                <a href="https://example.com/profile" class="teacher-card-profile" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-user"></i>プロフィールはこちら</a>
+              </div>
+              <a href="https://instagram.com/xxxx" class="teacher-card-instagram" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i> インスタアカウントはこちら</a>
+            </div>
+            -->
+            <!-- 川名佑芽講師 -->
+            <div class="teacher-card">
+              <div class="teacher-card-name">
+                <p>川名 佑芽</p>
+                <a href="https://www.kouros.com/about/popup103.html" class="teacher-card-profile" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-user"></i>プロフィールはこちら</a>
+              </div>
+              <a href="https://www.instagram.com/yu_me.ballet/" class="teacher-card-instagram" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i> インスタアカウントはこちら</a>
+            </div>
+            
+            <!-- 遠藤百々葉講師 -->
+            <div class="teacher-card">
+              <div class="teacher-card-name">
+                <p>遠藤 百々葉</p>
+                <a href="https://www.kouros.com/about/popup97.html" class="teacher-card-profile" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-user"></i>プロフィールはこちら</a>
+              </div>
+              <a href="https://www.instagram.com/_momo0ha/" class="teacher-card-instagram" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i> インスタアカウントはこちら</a>
+            </div>
+
+            <!-- 堀内恵講師 -->
+            <div class="teacher-card">
+              <div class="teacher-card-name">
+                <p>堀内 恵</p>
+                <a href="https://www.kouros.com/about/popup100.html" class="teacher-card-profile" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-user"></i>プロフィールはこちら</a>
+              </div>
+              <a href="#" class="teacher-card-instagram" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i> 準備中 </a>
+            </div>
+
+            <!-- 中山諒講師 -->
+            <div class="teacher-card">
+              <div class="teacher-card-name">
+                <p>中山 諒</p>
+                <a href="https://www.kouros.com/about/popup104.html" class="teacher-card-profile" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-user"></i>プロフィールはこちら</a>
+              </div>
+              <a href="https://www.instagram.com/ryoballet.0418/" class="teacher-card-instagram" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i> インスタアカウントはこちら</a>
+            </div>
+            
+            <!-- 講師募集 -->
+            <div id="teacher-section" class="teacher-invitation">
+              <h4 class="teacher-invitation-title">バレエの経験、眠らせたままになっていませんか？</h4>
+              <div class="teacher-invitation-image">
+                <img src="img/invite2.jpg" alt="講師募集中のイメージ">
+                <p>講師募集中</p>
+              </div>
+              <p class="teacher-invitation-text">教室、講師登録でバレエアプリから手軽にクラス宣伝ができ、レッスン受付もＱＲコードで簡単！</p>
+              <p class="teacher-invitation-annotation">※受講売上(レッスンフィー)は翌月に振込まれます。</p>
+              <button id="toggleForm2" class="invitation-btn">スタジオ掲載のご相談はこちら</button>
+              
+              <!-- モーダルフォーム2: 講師登録 -->
+              <div class="modal-overlay" id="formOverlay2">
+                <div class="modal-form-box">
+                  <form action="https://formsubmit.co/app_st@kouros.com" method="POST">
+                    <p>スタジオ・講師登録エントリーフォーム</p>
+                    <input type="text" name="name" placeholder="氏名(必須)" required>
+                    <input type="text" name="birth" placeholder="生年月日(必須)" required>
+                    <input type="text" name="address" placeholder="住所(必須)" required>
+                    <input type="text" name="number" placeholder="電話番号(必須)" required>
+                    <input type="email" name="email" placeholder="メールアドレス(必須)" required>
+                    <input type="text" name="class-name" placeholder="教室名・屋号(お持ちの方のみ)">
+                    <input type="text" name="place" placeholder="現在の開講地または開講希望地">
+                    <textarea name="message" rows="5" placeholder="指導経験、その他自由記入欄"></textarea>
+                    <input type="hidden" name="_next" value="https://www.j-bi.com/thanks.html">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="submit" value="送信">
+                  </form>
+                  <div class="modal-close">
+                    <button class="modal-close-btn" id="closeForm2">✕ 閉じる</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 体験レッスンセクション（下部） ===== -->
+    <section class="trial-section">
+      <p class="section-caption">オープンクラス 大人のためのバレエレッスン</p>
+      <div class="trial-price-box">
+        <div class="trial-price-label-bg">
+          <span class="trial-price-label">初回体験<br>レッスン</span>
+        </div>
+        <div class="trial-price-amount">
+          <span class="trial-price-digit1">1</span>
+          <span class="trial-price-digit2">2</span>
+          <span class="trial-price-digit3">0</span>
+          <span class="trial-price-digit4">0</span>
+        </div>
+        <div class="trial-price-unit">
+          <span class="trial-price-tax">（税込）</span><span class="trial-price-currency">円</span>
+        </div>
+      </div>
+      <div class="trial-app-highlight">
+        <div class="trial-app-caption-container">
+          <p class="trial-app-caption">無料インストール・体験ご予約はこちらから</p>
+          <i class="fas fa-arrow-down trial-app-arrow"></i>
+        </div>
+        <div class="trial-app-download">
+          <a href="https://apps.apple.com/jp/app/バレエアプリ/id1502873554" class="app-download-btn app-store-btn">
+            <img src="img/appstore.svg" alt="App Storeからダウンロード">
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.kouros.app1" class="app-download-btn google-play-btn">
+            <img src="img/googleplay.svg" alt="Google Playで手に入れよう">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== お問い合わせセクション ===== -->
+    <section class="contact-section">
+      <a href="mailto:app_st@kouros.com" class="contact-button">お問い合わせはこちら</a>
+    </section>
+  </main>
+
+  <!-- ===== フッター ===== -->
+  <footer>
+    <div class="footer-content">
+      <!-- フッターメインエリア -->
+      <div class="footer-main">
+        <!-- ロゴ・アプリ情報 -->
+                  <div class="footer-brand">
+            <img src="img/logo.svg" alt="バレエアプリBALLETのロゴ" class="footer-logo">
+          </div>
+
+        <!-- 会社情報 -->
+        <div class="footer-company">
+          <h3 class="footer-nav-title">会社</h3>
+          <ul class="footer-nav-list">
+            <li><a href="https://www.kouros.com/" class="footer-link" target="_blank" rel="noopener noreferrer">クーロスバレエスタジオ</a></li>
+            <li><a href="https://www.kouros.com/info/" class="footer-link" target="_blank" rel="noopener noreferrer">運営会社概要</a></li>
+            <li><a href="https://www.kouros.com/info/#:~:text=%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E4%BF%9D%E8%AD%B7%E6%96%B9%E9%87%9D%EF%BC%89" class="footer-link">プライバシーポリシー</a></li>
+            <li><a href="https://www.kouros.com/info/#:~:text=%E3%82%AF%E3%83%BC%E3%83%AD%E3%82%B9%E3%83%90%E3%83%AC%E3%82%A8%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E5%8F%8A%E3%81%B3%E3%80%8C%E3%82%AF%E3%83%BC%E3%83%AD%E3%82%B9%E3%83%90%E3%83%AC%E3%82%A8%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%80%8D%E3%82%A2%E3%83%97%E3%83%AA%E3%81%94%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84" class="footer-link">利用規約</a></li>
+          </ul>
+        </div>
+
+        <!-- SNS・連絡先 -->
+        <div class="footer-social">
+          <h3 class="footer-nav-title">SNS</h3>
+          <div class="social-links">
+            <a href="https://www.instagram.com/kouros_ballet/" class="social-link" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/kouros.ballet#" class="social-link" aria-label="Facebook">
+              <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.youtube.com/channel/UC_6zcDUJ5v6i98Ah4LiPoLA" class="social-link" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- フッターボトム -->
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2022 - 2025 kouros Corporation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+  <script>
+    $(function(){
+      // ===== スライダー初期化 =====
+      
+      // タブ1用スライダー（レッスン受講）
+      $('.feature-slider-images-1').slick({
+        autoplay: true,
+        dots: false,
+        arrows: true,
+        infinite: true,
+        speed: 500,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        asNavFor: '.feature-slider-text-1'
+      });
+      $('.feature-slider-text-1').slick({
+        autoplay: true,
+        dots: false,
+        arrows: false,
+        infinite: true,
+        speed: 500,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        asNavFor: '.feature-slider-images-1'
+      });
+
+      // タブ2用スライダー（主宰・先生）
+      $('.feature-slider-images-2').slick({
+        autoplay: true,
+        dots: false,
+        arrows: true,
+        infinite: true,
+        speed: 500,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        asNavFor: '.feature-slider-text-2'
+      });
+      $('.feature-slider-text-2').slick({
+        autoplay: true,
+        dots: false,
+        arrows: false,
+        infinite: true,
+        speed: 500,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        asNavFor: '.feature-slider-images-2'
+      });
+
+      // ===== タブ切り替え処理 =====
+      $('input[name="tab"]').on('change', function () {
+        const selectedTab = $(this).attr('id');
+
+        if (selectedTab === 'tab1') {
+          // タブ1に切り替え時、スライダーを最初に戻す
+          $('.feature-slider-images-1').slick('slickGoTo', 0);
+          $('.feature-slider-text-1').slick('slickGoTo', 0);
+          $('.feature-slider-images-1').slick('setPosition');
+          $('.feature-slider-text-1').slick('setPosition');
+        } else if (selectedTab === 'tab2') {
+          // タブ2に切り替え時、スライダーを最初に戻す
+          $('.feature-slider-images-2').slick('slickGoTo', 0);
+          $('.feature-slider-text-2').slick('slickGoTo', 0);
+          $('.feature-slider-images-2').slick('setPosition');
+          $('.feature-slider-text-2').slick('setPosition');
+        }
+      });
+
+      // ===== モーダルフォーム制御 =====
+      
+      // タブ1のフォーム制御（スタジオ掲載相談）
+      $('#toggleForm1').on('click', function () {
+        $('#formOverlay1').addClass('active');
+        $('body').addClass('modal-open');
+      });
+      $('#closeForm1').on('click', function () {
+        $('#formOverlay1').removeClass('active');
+        $('body').removeClass('modal-open');
+      });
+
+      // タブ2のフォーム制御（講師登録）
+      $('#toggleForm2').on('click', function () {
+        $('#formOverlay2').addClass('active');
+        $('body').addClass('modal-open');
+      });
+      $('#closeForm2').on('click', function () {
+        $('#formOverlay2').removeClass('active');
+        $('body').removeClass('modal-open');
+      });
+
+      // モーダルオーバーレイをクリックしたら閉じる
+      $('#formOverlay1').on('click', function(e) {
+      if (e.target === this) {
+      $(this).removeClass('active');
+      $('body').removeClass('modal-open');
+        }
+      });
+      $('#formOverlay2').on('click', function(e) {
+      if (e.target === this) {
+      $(this).removeClass('active');
+      $('body').removeClass('modal-open');
+        }
+      });
+
+      // ===== Enterキーでの送信を無効化（textareaは除外） =====
+      $(document).on('keydown', 'input:not([type="submit"]), select', function (e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          return false;
+        }
+      });
+    });
+  </script>
+</body>
+</html>
